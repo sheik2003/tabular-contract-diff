@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabular-contract-diff"
+version = "0.1.0"
+description = "Detect potentially breaking changes between tabular database schema contracts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["data-engineering", "schema", "sqlite", "data-contracts", "ci"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Database",
+]
+
+[project.scripts]
+tabular-contract = "tabular_contract_diff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

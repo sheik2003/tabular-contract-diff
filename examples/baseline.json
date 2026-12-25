@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "tables": {
+    "orders": {
+      "columns": {
+        "order_id": {"type": "INTEGER", "nullable": false, "default": null, "generated": "none"},
+        "status": {"type": "TEXT", "nullable": true, "default": null, "generated": "none"}
+      },
+      "primary_key": ["order_id"]
+    }
+  }
+}
